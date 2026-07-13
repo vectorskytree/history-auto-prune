@@ -1,4 +1,4 @@
-const HISTORY_RETENTION_MS = 24 * 60 * 60 * 1000;
+const HISTORY_RETENTION_MS = 60 * 60 * 1000;
 const CLEANUP_ALARM_NAME = 'history-auto-prune.cleanup';
 const CLEANUP_PERIOD_MINUTES = 60;
 

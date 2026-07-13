@@ -68,10 +68,10 @@ assert.equal(typeof listeners.alarm, 'function');
 assert.ok(!calls.some(([name]) => name === 'alarms.create'), 'alarm must not be created at top level');
 
 (async () => {
-  await context.clearOldHistory(48 * 60 * 60 * 1000);
+  await context.clearOldHistory(2 * 60 * 60 * 1000);
   assert.equal(
     JSON.stringify(calls.at(-1)),
-    JSON.stringify(['deleteRange', { startTime: 0, endTime: 24 * 60 * 60 * 1000 }])
+    JSON.stringify(['deleteRange', { startTime: 0, endTime: 60 * 60 * 1000 }])
   );
 
   await context.ensureCleanupAlarm();

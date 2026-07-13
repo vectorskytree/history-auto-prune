@@ -1,7 +1,7 @@
 {
   "name": "history-auto-prune",
-  "version": "1.0.0",
-  "description": "Chrome extension that automatically clears browsing history older than 24 hours.",
+  "version": "1.1.0",
+  "description": "Chrome extension that automatically clears browsing history older than 1 hour.",
   "private": true,
   "type": "commonjs",
   "scripts": {

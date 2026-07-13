@@ -1,10 +1,10 @@
 # History Auto Prune
 
-A small Manifest V3 Chrome extension that automatically clears Chrome browsing history older than 24 hours.
+A small Manifest V3 Chrome extension that automatically clears Chrome browsing history older than 1 hour.
 
 ## What it does
 
-- Deletes history entries older than 24 hours using `chrome.history.deleteRange()`.
+- Deletes history entries older than 1 hour using `chrome.history.deleteRange()`.
 - Runs once when the extension is installed or updated.
 - Runs once whenever Chrome starts.
 - Schedules an hourly cleanup using `chrome.alarms`.
@@ -29,4 +29,4 @@ A small Manifest V3 Chrome extension that automatically clears Chrome browsing h
 3. Click "service worker" to inspect logs.
 4. Look for `History Auto Prune cleanup completed` messages.
 
-Chrome does not provide an easy local way to create browsing-history entries with arbitrary old timestamps, so functional verification is primarily by checking that the extension loads, the service worker runs without errors, and `chrome.history.deleteRange()` is called with the expected 24-hour cutoff.
+Chrome does not provide an easy local way to create browsing-history entries with arbitrary old timestamps, so functional verification is primarily by checking that the extension loads, the service worker runs without errors, and `chrome.history.deleteRange()` is called with the expected 1-hour cutoff.
